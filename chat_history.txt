@@ -1,0 +1,17 @@
+[2026-08-05 14:15:30] System: Bienvenue sur le Support IT. Comment puis-je vous aider ?
+[2026-08-05 14:15:56] Vous: ma souris ne marche pas je fais quoi
+[2026-08-05 14:16:04] Technicien IT: Voici quelques étapes que vous pouvez suivre pour tenter de résoudre votre problème de souris qui ne fonctionne pas :
+
+1. Vérifiez d'abord que votre souris est correctement branchée à votre ordinateur. Assurez-vous que le câble est bien inséré dans un port USB fonctionnel.
+
+2. Essayez de brancher votre souris sur un autre port USB de votre ordinateur pour voir si le problème persiste. Parfois, le port USB utilisé peut être défectueux.
+
+3. Redémarrez votre ordinateur. Il arrive parfois qu'un redémarrage résolve les problèmes techniques mineurs.
+
+4. Vérifiez si votre souris fonctionne sur un autre ordinateur. Cela permettra de déterminer si le problème vient de la souris elle-même ou de votre ordinateur.
+
+5. Mettez à jour les pilotes de votre souris. Pour ce faire, rendez-vous dans le Gestionnaire de périphériques de Windows, recherchez votre souris, faites un clic droit dessus et sélectionnez l'option "Mettre à jour le pilote".
+
+6. Si aucune des étapes précédentes n'a résolu le problème, il est possible que votre souris soit défectueuse et nécessite d'être remplacée.
+
+En suivant ces étapes, vous devriez être en mesure de diagnostiquer et éventuellement résoudre le problème avec votre souris. Si le problème persiste, n'hésitez pas à contacter le support technique de la marque de votre souris pour obtenir de l'aide supplémentaire.

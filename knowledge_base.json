@@ -1,0 +1,5 @@
+{
+  "mot de passe": "Pour réinitialiser votre mot de passe, visitez le portail SSL Self-Service ou contactez l'administrateur système.",
+  "wifi": "Vérifiez que le VPN n'est pas bloquant, oubliez le réseau 'Company-Wifi' puis reconnectez-vous avec vos identifiants AD.",
+  "imprimante": "Assurez-vous que l'imprimante est bien configurée sur le port TCP/IP 9100 et que le spouleur d'impression est actif."
+}
